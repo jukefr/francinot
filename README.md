@@ -2,6 +2,10 @@
 
 A test runner for 42 projects regrouping many different testers
 
+![42](https://img.shields.io/badge/42-Test%20Runner-000000?style=flat-square&logo=42&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
+
 Aims to be more maintainable and simpler to contribute to, less abstractions, less complexity.
 
 - Please don't blindly paste commands from this readme without understanding what you are doing.
